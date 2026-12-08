@@ -1,8 +1,1 @@
-[
-  {
-    "advisory": "GHSA-g3hv-75wg-m249",
-    "package": "minimatch",
-    "reason": "Reached only through eslint and typescript-eslint, development tools that match our own lint globs; never bundled and never given untrusted patterns. The fix is only in minimatch 11, and even the latest eslint still requires ^10.",
-    "reviewBy": "2026-12-04"
-  }
-]
+[]
